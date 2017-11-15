@@ -17,10 +17,14 @@ Returns a fully usable MySQLi connection.
 Does about the same at `Connect()`, works the same as `Connect()` but instead uses a [Persistent Connection](http://php.net/manual/en/features.persistent-connections.php).  
 Useful in some situations, but for most cases, `Connect()` works fine.  
 
-## Example Usage
-Below is some example usage on using the Database class:
+## Close(mysqli $conn)
+Closes the MySQLi connection for you.  
+Returns `True` if this was a success, returns `False` if it failed.
 
-### Making a Connection
+# Example Usage
+Below is some example usage for using the Database class:
+
+## Making a Connection
 ```php
 $MySQL_Config = array(
     "Host" => "127.0.0.1",
@@ -32,7 +36,7 @@ require('FinlayDaG33k.class.php'); // Load the FinlayDaG33k Class
 $conn = $FinlayDaG33k->Database::Connect($MySQL_Config); // Open up a connection
 ```
 
-### Closing a Connection
+## Closing a Connection
 This example assumes that you've used the `$conn` variable name in the `Making a Connection` Example.
 ```php
 $FinlayDaG33k->Database::Close($conn);
