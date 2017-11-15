@@ -7,6 +7,6 @@ In order to get started, all you have to do is include the main class (note that
 ```php
 require('FinlayDaG33k.class.php');
 ```
-It's simple as that!
+It's simple as that!  
 After you've done that, the class will automagically load any module that is in the `/modules` folder.  
 Please do note that it will **only** load files that are using the `.fdg.php` extension.
