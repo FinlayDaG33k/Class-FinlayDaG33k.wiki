@@ -13,7 +13,7 @@ $MySQL_Config = array(
     "Password" => "RGlkLXlvdS1yZWFsbHktcnVuLXRoaXMtdGhyb3VnaC1hbi1lbmNvZGVyPw==", // This has to be encoded in base64!
     "Database" => "FinlayDaG33k"
 );
-$conn = $FinlayDaG33k->Database::Connect($MySQL_Config); // Open up a connection
+$conn = $FinlayDaG33k->Database->Connect($MySQL_Config); // Open up a connection
 ```
 
 
@@ -30,7 +30,7 @@ $MySQL_Config = array(
     "Password" => "RGlkLXlvdS1yZWFsbHktcnVuLXRoaXMtdGhyb3VnaC1hbi1lbmNvZGVyPw==", // This has to be encoded in base64!
     "Database" => "FinlayDaG33k"
 );
-$pconn = $FinlayDaG33k->Database::PConnect($MySQL_Config); // Open up a connection
+$pconn = $FinlayDaG33k->Database->PConnect($MySQL_Config); // Open up a connection
 ```
 
 # Close(mysqli $conn)
@@ -38,5 +38,5 @@ Closes the MySQLi connection for you.
 Returns `True` if this was a success, returns `False` if it failed.
 ## Example Usage
 ```php
-$FinlayDaG33k->Database::Close($conn);
+$FinlayDaG33k->Database->Close($conn);
 ```
