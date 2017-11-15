@@ -2,3 +2,20 @@ This class contains the Database stuff that I often use.
 It's built upon `MySQLi` but can be adapted to `PDO` in the future.
 
 ## Example Usage
+Below is some example usage on using the Database class:
+### Making a Connection
+```php
+$MYSQL_Config = array(
+    "Host" => "127.0.0.1",
+    "Username" => "FinlayDaG33k",
+    "Password" => "RGlkLXlvdS1yZWFsbHktcnVuLXRoaXMtdGhyb3VnaC1hbi1lbmNvZGVyPw==", // This has to be encoded in base64!
+);
+require('FinlayDaG33k.class.php'); // Load the FinlayDaG33k Class
+$conn = $FinlayDaG33k->Database::Connect($MySQL_Config); // Open up a connection
+```
+
+### Closing a Connection
+This example assumes that you've used the `$conn` variable name in the `Making a Connection` Example.
+```php
+$FinlayDaG33k->Database::Close($conn);
+```
