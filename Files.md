@@ -18,6 +18,8 @@ echo $FinlayDaG33k->Files->sizeToBinary($totalBytes,$units,2);
 
 # sizeToSI(int $bytes, array $units [, int $precision = 2])
 Does the same as `sizeToBinary()`, but instead of dividing by `1024`, it divides by `1000`.
+
+## Example Usage
 ```php
 
 $totalBytes = 1572864;
