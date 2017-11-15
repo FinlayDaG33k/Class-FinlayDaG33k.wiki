@@ -8,5 +8,8 @@ In order to get started, all you have to do is include the main class (note that
 require('FinlayDaG33k.class.php');
 ```
 It's simple as that!  
+The class has been build so that it will automagically load itself into the `$FinlayDaG33k` variable!  
+
+
 After you've done that, the class will automagically load any module that is in the `/modules` folder.  
 Please do note that it will **only** load files that are using the `.fdg.php` extension.
