@@ -1,4 +1,3 @@
-# Getting Started
 This class is a modular system containing some handy functions that I've created over time.  
 These functions are to be found in several of my projects, so in order to save time I created this system.  
 At the time of writing this Wiki, no module is dependent on one and another, so feel free to mix and match as you please.  
