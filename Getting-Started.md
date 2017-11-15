@@ -12,3 +12,5 @@ The class has been build so that it will automagically load itself into the `$Fi
 
 After you've done that, the class will automagically load any module that is in the `/modules` folder.  
 Please do note that it will **only** load files that are using the `.fdg.php` extension.
+
+All code examples on the wiki assume that you've already included the `FinlayDaG33k.class.php` file in your script.
