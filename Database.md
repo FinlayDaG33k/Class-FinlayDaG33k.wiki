@@ -13,7 +13,6 @@ $MySQL_Config = array(
     "Password" => "RGlkLXlvdS1yZWFsbHktcnVuLXRoaXMtdGhyb3VnaC1hbi1lbmNvZGVyPw==", // This has to be encoded in base64!
     "Database" => "FinlayDaG33k"
 );
-require('FinlayDaG33k.class.php'); // Load the FinlayDaG33k Class
 $conn = $FinlayDaG33k->Database::Connect($MySQL_Config); // Open up a connection
 ```
 
@@ -31,7 +30,6 @@ $MySQL_Config = array(
     "Password" => "RGlkLXlvdS1yZWFsbHktcnVuLXRoaXMtdGhyb3VnaC1hbi1lbmNvZGVyPw==", // This has to be encoded in base64!
     "Database" => "FinlayDaG33k"
 );
-require('FinlayDaG33k.class.php'); // Load the FinlayDaG33k Class
 $pconn = $FinlayDaG33k->Database::PConnect($MySQL_Config); // Open up a connection
 ```
 
