@@ -1,5 +1,23 @@
 This class contains the Database stuff that I often use.  
 It's built upon `MySQLi` but can be adapted to `PDO` in the future.
+
+## Connect(array $config)
+Make a connection to the MySQL database.  
+requires the following array to be passed:
+```
+string Host
+string Username
+string Password
+string Database
+```
+
+Returns a fully usable MySQLi connection.
+
+## PConnect(array $config)
+Does about the same at `Connect()`, works the same as `Connect()` but instead uses a [Persistent Connection](http://php.net/manual/en/features.persistent-connections.php).  
+Useful in some situations, but for most cases, `Connect()` works fine.  
+
+## Example Usage
 Below is some example usage on using the Database class:
 
 ### Making a Connection
