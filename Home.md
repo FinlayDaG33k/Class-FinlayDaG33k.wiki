@@ -1,1 +1,1 @@
-# This wiki has been moved to [FinlayDaG33k Docs](https://docs.finlaydag33k.nl/docs/Class-FinlayDaG33k)
+## This wiki has been moved to [FinlayDaG33k Docs](https://docs.finlaydag33k.nl/docs/Class-FinlayDaG33k)
