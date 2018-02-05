@@ -1,2 +1,1 @@
-Welcome to the Class-FinlayDaG33k wiki!  
-This wiki is still a huge work in progress!
+# This wiki has been moved to [FinlayDaG33k Docs](https://docs.finlaydag33k.nl/docs/Class-FinlayDaG33k)
